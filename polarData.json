@@ -1,0 +1,386 @@
+[
+  {
+    "canliAdi": "Ahtapot",
+    "hangiCanli": 1,
+    "hangiBitki": -1,
+    "hangiHayvan": 1,
+    "hangiOmurgali": -1,
+    "hangiOmurgasiz": 5
+  },
+  {
+    "canliAdi": "Akrep",
+    "hangiCanli": 1,
+    "hangiBitki": -1,
+    "hangiHayvan": 1,
+    "hangiOmurgali": -1,
+    "hangiOmurgasiz": 1
+  },
+  {
+    "canliAdi": "Albatros",
+    "hangiCanli": 1,
+    "hangiBitki": -1,
+    "hangiHayvan": 0,
+    "hangiOmurgali": 2,
+    "hangiOmurgasiz": -1
+  },
+  {
+    "canliAdi": "Algler",
+    "hangiCanli": 3,
+    "hangiBitki": -1,
+    "hangiHayvan": -1,
+    "hangiOmurgali": -1,
+    "hangiOmurgasiz": -1
+  },
+  {
+    "canliAdi": "Amip",
+    "hangiCanli": 3,
+    "hangiBitki": -1,
+    "hangiHayvan": -1,
+    "hangiOmurgali": -1,
+    "hangiOmurgasiz": -1
+  },
+  {
+    "canliAdi": "Aslan",
+    "hangiCanli": 1,
+    "hangiBitki": -1,
+    "hangiHayvan": 0,
+    "hangiOmurgali": 3,
+    "hangiOmurgasiz": -1
+  },
+  {
+    "canliAdi": "Aslan balığı",
+    "hangiCanli": 1,
+    "hangiBitki": -1,
+    "hangiHayvan": 0,
+    "hangiOmurgali": 1,
+    "hangiOmurgasiz": -1
+  },
+  {
+    "canliAdi": "Atkuyruğu",
+    "hangiCanli": 0,
+    "hangiBitki": 1,
+    "hangiHayvan": -1,
+    "hangiOmurgali": -1,
+    "hangiOmurgasiz": -1
+  },
+  {
+    "canliAdi": "Balina",
+    "hangiCanli": 1,
+    "hangiBitki": -1,
+    "hangiHayvan": 0,
+    "hangiOmurgali": 1,
+    "hangiOmurgasiz": -1
+  },
+  {
+    "canliAdi": "Böcek",
+    "hangiCanli": 1,
+    "hangiBitki": -1,
+    "hangiHayvan": 1,
+    "hangiOmurgali": -1,
+    "hangiOmurgasiz": 1
+  },
+  {
+    "canliAdi": "Deniz anası",
+    "hangiCanli": 1,
+    "hangiBitki": -1,
+    "hangiHayvan": 1,
+    "hangiOmurgali": -1,
+    "hangiOmurgasiz": 2
+  },
+  {
+    "canliAdi": "Deniz kestanesi",
+    "hangiCanli": 1,
+    "hangiBitki": -1,
+    "hangiHayvan": 1,
+    "hangiOmurgali": -1,
+    "hangiOmurgasiz": 0
+  },
+  {
+    "canliAdi": "Deniz yıldızı",
+    "hangiCanli": 1,
+    "hangiBitki": -1,
+    "hangiHayvan": 1,
+    "hangiOmurgali": -1,
+    "hangiOmurgasiz": 0
+  },
+  {
+    "canliAdi": "Deniz hıyarı",
+    "hangiCanli": 1,
+    "hangiBitki": -1,
+    "hangiHayvan": 1,
+    "hangiOmurgali": -1,
+    "hangiOmurgasiz": 0
+  },
+  {
+    "canliAdi": "Deve",
+    "hangiCanli": 1,
+    "hangiBitki": -1,
+    "hangiHayvan": 0,
+    "hangiOmurgali": 3,
+    "hangiOmurgasiz": -1
+  },
+  {
+    "canliAdi": "Deve kuşu",
+    "hangiCanli": 1,
+    "hangiBitki": -1,
+    "hangiHayvan": 0,
+    "hangiOmurgali": 2,
+    "hangiOmurgasiz": -1
+  },
+  {
+    "canliAdi": "Eğrelti otu",
+    "hangiCanli": 0,
+    "hangiBitki": 1,
+    "hangiHayvan": -1,
+    "hangiOmurgali": -1,
+    "hangiOmurgasiz": -1
+  },
+  {
+    "canliAdi": "Elma",
+    "hangiCanli": 0,
+    "hangiBitki": 0,
+    "hangiHayvan": -1,
+    "hangiOmurgali": -1,
+    "hangiOmurgasiz": -1
+  },
+  {
+    "canliAdi": "Fok balığı",
+    "hangiCanli": 1,
+    "hangiBitki": -1,
+    "hangiHayvan": 0,
+    "hangiOmurgali": 3,
+    "hangiOmurgasiz": -1
+  },
+  {
+    "canliAdi": "Göknar",
+    "hangiCanli": 0,
+    "hangiBitki": 0,
+    "hangiHayvan": -1,
+    "hangiOmurgali": -1,
+    "hangiOmurgasiz": -1
+  },
+  {
+    "canliAdi": "Hidra",
+    "hangiCanli": 1,
+    "hangiBitki": -1,
+    "hangiHayvan": 1,
+    "hangiOmurgali": -1,
+    "hangiOmurgasiz": 2
+  },
+  {
+    "canliAdi": "Kancalı kurt",
+    "hangiCanli": 1,
+    "hangiBitki": -1,
+    "hangiHayvan": 1,
+    "hangiOmurgali": -1,
+    "hangiOmurgasiz": 3
+  },
+  {
+    "canliAdi": "Kaplumbağa",
+    "hangiCanli": 1,
+    "hangiBitki": -1,
+    "hangiHayvan": 0,
+    "hangiOmurgali": 4,
+    "hangiOmurgasiz": -1
+  },
+  {
+    "canliAdi": "Karayosunu",
+    "hangiCanli": 0,
+    "hangiBitki": 1,
+    "hangiHayvan": -1,
+    "hangiOmurgali": -1,
+    "hangiOmurgasiz": -1
+  },
+  {
+    "canliAdi": "Kartal",
+    "hangiCanli": 1,
+    "hangiBitki": -1,
+    "hangiHayvan": 0,
+    "hangiOmurgali": 2,
+    "hangiOmurgasiz": -1
+  },
+  {
+    "canliAdi": "Kibritotu",
+    "hangiCanli": 0,
+    "hangiBitki": 1,
+    "hangiHayvan": -1,
+    "hangiOmurgali": -1,
+    "hangiOmurgasiz": -1
+  },
+  {
+    "canliAdi": "Köpek balığı",
+    "hangiCanli": 1,
+    "hangiBitki": -1,
+    "hangiHayvan": 0,
+    "hangiOmurgali": 1,
+    "hangiOmurgasiz": -1
+  },
+  {
+    "canliAdi": "Kurbağa",
+    "hangiCanli": 1,
+    "hangiBitki": -1,
+    "hangiHayvan": 0,
+    "hangiOmurgali": 0,
+    "hangiOmurgasiz": -1
+  },
+  {
+    "canliAdi": "Kuşburnu",
+    "hangiCanli": 0,
+    "hangiBitki": 0,
+    "hangiHayvan": -1,
+    "hangiOmurgali": -1,
+    "hangiOmurgasiz": -1
+  },
+  {
+    "canliAdi": "Küf mantarı",
+    "hangiCanli": 2,
+    "hangiBitki": -1,
+    "hangiHayvan": -1,
+    "hangiOmurgali": -1,
+    "hangiOmurgasiz": -1
+  },
+  {
+    "canliAdi": "Mercan",
+    "hangiCanli": 1,
+    "hangiBitki": -1,
+    "hangiHayvan": 1,
+    "hangiOmurgali": -1,
+    "hangiOmurgasiz": 2
+  },
+  {
+    "canliAdi": "Midye",
+    "hangiCanli": 1,
+    "hangiBitki": -1,
+    "hangiHayvan": 1,
+    "hangiOmurgali": -1,
+    "hangiOmurgasiz": 5
+  },
+  {
+    "canliAdi": "Mor menekşe",
+    "hangiCanli": 0,
+    "hangiBitki": 0,
+    "hangiHayvan": -1,
+    "hangiOmurgali": -1,
+    "hangiOmurgasiz": -1
+  },
+  {
+    "canliAdi": "Ornitorenk",
+    "hangiCanli": 1,
+    "hangiBitki": -1,
+    "hangiHayvan": 0,
+    "hangiOmurgali": 3,
+    "hangiOmurgasiz": -1
+  },
+  {
+    "canliAdi": "Öglena",
+    "hangiCanli": 3,
+    "hangiBitki": -1,
+    "hangiHayvan": -1,
+    "hangiOmurgali": -1,
+    "hangiOmurgasiz": -1
+  },
+  {
+    "canliAdi": "Örümcek",
+    "hangiCanli": 1,
+    "hangiBitki": -1,
+    "hangiHayvan": 1,
+    "hangiOmurgali": -1,
+    "hangiOmurgasiz": 1
+  },
+  {
+    "canliAdi": "Paramesyum",
+    "hangiCanli": 3,
+    "hangiBitki": -1,
+    "hangiHayvan": -1,
+    "hangiOmurgali": -1,
+    "hangiOmurgasiz": -1
+  },
+  {
+    "canliAdi": "Penguen",
+    "hangiCanli": 1,
+    "hangiBitki": -1,
+    "hangiHayvan": 0,
+    "hangiOmurgali": 2,
+    "hangiOmurgasiz": -1
+  },
+  {
+    "canliAdi": "Planaryum",
+    "hangiCanli": 1,
+    "hangiBitki": -1,
+    "hangiHayvan": 1,
+    "hangiOmurgali": -1,
+    "hangiOmurgasiz": 3
+  },
+  {
+    "canliAdi": "Salyangoz",
+    "hangiCanli": 1,
+    "hangiBitki": -1,
+    "hangiHayvan": 1,
+    "hangiOmurgali": -1,
+    "hangiOmurgasiz": 5
+  },
+  {
+    "canliAdi": "Sarı sünger",
+    "hangiCanli": 1,
+    "hangiBitki": -1,
+    "hangiHayvan": 1,
+    "hangiOmurgali": -1,
+    "hangiOmurgasiz": 4
+  },
+  {
+    "canliAdi": "Semender",
+    "hangiCanli": 1,
+    "hangiBitki": -1,
+    "hangiHayvan": 0,
+    "hangiOmurgali": 0,
+    "hangiOmurgasiz": -1
+  },
+  {
+    "canliAdi": "Şapkalı mantar",
+    "hangiCanli": 2,
+    "hangiBitki": -1,
+    "hangiHayvan": -1,
+    "hangiOmurgali": -1,
+    "hangiOmurgasiz": -1
+  },
+  {
+    "canliAdi": "Timsah",
+    "hangiCanli": 1,
+    "hangiBitki": -1,
+    "hangiHayvan": 0,
+    "hangiOmurgali": 4,
+    "hangiOmurgasiz": -1
+  },
+  {
+    "canliAdi": "Toprak solucanı",
+    "hangiCanli": 1,
+    "hangiBitki": -1,
+    "hangiHayvan": 1,
+    "hangiOmurgali": -1,
+    "hangiOmurgasiz": 3
+  },
+  {
+    "canliAdi": "Vatoz balığı",
+    "hangiCanli": 1,
+    "hangiBitki": -1,
+    "hangiHayvan": 0,
+    "hangiOmurgali": 1,
+    "hangiOmurgasiz": -1
+  },
+  {
+    "canliAdi": "Yengeç",
+    "hangiCanli": 1,
+    "hangiBitki": -1,
+    "hangiHayvan": 1,
+    "hangiOmurgali": -1,
+    "hangiOmurgasiz": 1
+  },
+  {
+    "canliAdi": "Yılan",
+    "hangiCanli": 1,
+    "hangiBitki": -1,
+    "hangiHayvan": 0,
+    "hangiOmurgali": 4,
+    "hangiOmurgasiz": -1
+  }
+]
